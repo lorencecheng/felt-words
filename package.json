@@ -1,0 +1,17 @@
+{
+  "name": "felt-words",
+  "version": "1.0.0",
+  "private": true,
+  "description": "毛毡单词 FELT WORDS — 小学英语单词闪卡（羊毛毡插画 + 一元一辅记忆法），TypeScript + esbuild，产出单文件 HTML",
+  "type": "module",
+  "scripts": {
+    "typecheck": "./node_modules/.bin/tsc --noEmit",
+    "build": "node build.mjs",
+    "art": "python3 tools/felt.py"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "typescript": "^5.6.0"
+  },
+  "license": "MIT"
+}
